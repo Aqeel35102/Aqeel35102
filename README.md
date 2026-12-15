@@ -50,7 +50,7 @@ Specialized in:
 
 ---
 
-## 🧰 Tech Stack (Clickable Icons)
+## 🧰 Tech Stack
 
 ### ⚙️ Core Stack
 
